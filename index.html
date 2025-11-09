@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+<meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login</title>
+<style>
+#panel, .flip {
+  padding: 10px;
+  text-align: center;
+  background-color: #000000;
+  color: white;
+  border: solid 1px #000000;
+  margin: auto;
+  cursor:pointer;
+}
+
+#panel {
+  display: none;
+}
+</style>
+<style>
+      body {
+        user-select: none;
+      }
+    </style>
+
+<style>
+p {
+  color: #140000;
+}
+</style>
+</head>
+<body bgcolor="#000000" text="#660000">
+    
+<h1></h1>
+<p></p>
+<script>
+function myFunction() {
+
+var pass = document.getElementById("pwd").value;
+
+if (pass === "ITISHERE")
+ {  
+   document.getElementById("panel").style.display = "block";
+  }
+else
+{
+document.write('Wrong Password');
+}
+}
+
+</script>
+
+
+Password <input type="password" id="pwd" >
+<button onClick="myFunction()" >Enter</button>
+
+<div id="panel">
+<a href="https://www.youtube.com/watch?v=lcT51CTAfEE">Click here</a>
+</div>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<p>SBTDRMCP</p>
+
+</body>
+</html>
